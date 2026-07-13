@@ -1,0 +1,3 @@
+accuracy
+Formula: \mathrm{Accuracy}=\frac{TP+TN}{TP+TN+FP+FN}
+Definitions and relevance: The fraction of accreditation decisions correctly classified.

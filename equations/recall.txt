@@ -1,0 +1,3 @@
+recall
+Formula: \mathrm{Recall}=\frac{TP}{TP+FN}
+Definitions and relevance: Among programmes truly in a class, the fraction recovered by the model.

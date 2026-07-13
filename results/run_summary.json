@@ -1,0 +1,18 @@
+{
+  "observations": 22150,
+  "features_before_encoding": 51,
+  "class_distribution": {
+    "DENIED": 3505,
+    "FULL": 10413,
+    "INTERIM": 8232
+  },
+  "best_model": "Logistic Regression",
+  "cross_validation_macro_f1": 0.9665752392850302,
+  "cross_validation_macro_f1_std": 0.00036861949401625985,
+  "test_accuracy": 0.9647855530474041,
+  "macro_f1": 0.9647708070338165,
+  "roc_auc_ovr_macro": 0.9967815186941529,
+  "figures": "/Users/macbook/Documents/paper_analysis/paper_analysis/figures",
+  "tables": "/Users/macbook/Documents/paper_analysis/paper_analysis/tables",
+  "reports": "/Users/macbook/Documents/paper_analysis/paper_analysis/report"
+}

@@ -1,0 +1,3 @@
+shap
+Formula: f(x)=\phi_0+\sum_{i=1}^{M}\phi_i
+Definitions and relevance: phi_i is the contribution of feature i to the model output for a programme, supporting explanation of accreditation-risk predictions.

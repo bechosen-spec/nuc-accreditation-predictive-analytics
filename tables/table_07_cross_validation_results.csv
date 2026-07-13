@@ -1,0 +1,22 @@
+model,fold,metric,score
+Logistic Regression,1,f1_macro,0.9665770247599926
+Logistic Regression,2,f1_macro,0.9661228843607463
+Logistic Regression,3,f1_macro,0.9670258087343515
+Logistic Regression (class weighted),1,f1_macro,0.9642304884670551
+Logistic Regression (class weighted),2,f1_macro,0.9652049119777688
+Logistic Regression (class weighted),3,f1_macro,0.9647350615411904
+Decision Tree,1,f1_macro,0.7248219988212492
+Decision Tree,2,f1_macro,0.7252387641982394
+Decision Tree,3,f1_macro,0.7249111640763108
+Random Forest,1,f1_macro,0.9488212968669076
+Random Forest,2,f1_macro,0.947918990126915
+Random Forest,3,f1_macro,0.949147346456059
+Random Forest (class weighted),1,f1_macro,0.9462520394488413
+Random Forest (class weighted),2,f1_macro,0.9446161617074457
+Random Forest (class weighted),3,f1_macro,0.9439048487749733
+Gradient Boosting,1,f1_macro,0.9307215753750927
+Gradient Boosting,2,f1_macro,0.9301259053953822
+Gradient Boosting,3,f1_macro,0.9342558687190268
+Voting Ensemble,1,f1_macro,0.9461104763631921
+Voting Ensemble,2,f1_macro,0.9465088573157491
+Voting Ensemble,3,f1_macro,0.9458704557034592

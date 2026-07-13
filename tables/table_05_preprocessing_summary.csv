@@ -1,0 +1,8 @@
+step,detail
+Identifier removal,"programme_id, institution_name, programme_name"
+Leakage prevention,Composite score columns excluded because they directly encode accreditation scoring dimensions.
+Categorical encoding,One-hot encoding with unknown-category handling inside scikit-learn pipelines.
+Scaling,StandardScaler applied inside the Logistic Regression pipeline only.
+Train-test split,80/20 stratified split with random_state=42.
+Cross-validation,3-fold stratified CV on training data.
+Class imbalance handling,"Stratified split, balanced metrics, and class-weighted LR/RF variants; SMOTE not used because classes are not severely imbalanced and synthetic resampling is not justified."

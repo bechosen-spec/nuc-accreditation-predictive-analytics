@@ -1,0 +1,3 @@
+gradient_boosting
+Formula: F_m(x)=F_{m-1}(x)+\nu\gamma_m h_m(x)
+Definitions and relevance: F_m is the boosted additive model at stage m, nu is the learning rate, and h_m is the weak learner fitted to residual/error information.

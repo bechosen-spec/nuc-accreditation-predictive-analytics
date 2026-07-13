@@ -1,0 +1,59 @@
+standardisation
+Formula: z_i = \frac{x_i-\mu}{\sigma}
+Definitions and relevance: x_i is an input feature value, mu is the training-set mean and sigma is the training-set standard deviation. In this study it standardises numeric questionnaire predictors for Logistic Regression.
+
+logistic_regression
+Formula: P(y=k\mid x)=\frac{\exp(\beta_k^\top x)}{\sum_{j=1}^{K}\exp(\beta_j^\top x)}
+Definitions and relevance: K is the number of accreditation classes, x is the programme feature vector, and beta_k are class-specific coefficients.
+
+decision_tree_gini
+Formula: G(t)=1-\sum_{k=1}^{K}p_{k,t}^{2}
+Definitions and relevance: p_{k,t} is the proportion of class k at node t. Splits prefer lower impurity, separating programmes into more homogeneous accreditation-risk groups.
+
+random_forest_voting
+Formula: \hat{y}=\operatorname{mode}\{h_b(x)\}_{b=1}^{B}
+Definitions and relevance: B is the number of trees and h_b(x) is the class predicted by tree b for a programme.
+
+gradient_boosting
+Formula: F_m(x)=F_{m-1}(x)+\nu\gamma_m h_m(x)
+Definitions and relevance: F_m is the boosted additive model at stage m, nu is the learning rate, and h_m is the weak learner fitted to residual/error information.
+
+soft_voting
+Formula: \hat{y}=\arg\max_k \frac{1}{M}\sum_{m=1}^{M}P_m(y=k\mid x)
+Definitions and relevance: M is the number of member models and P_m is each model's class probability for an accreditation outcome.
+
+accuracy
+Formula: \mathrm{Accuracy}=\frac{TP+TN}{TP+TN+FP+FN}
+Definitions and relevance: The fraction of accreditation decisions correctly classified.
+
+precision
+Formula: \mathrm{Precision}=\frac{TP}{TP+FP}
+Definitions and relevance: Among programmes predicted as a class, the fraction truly in that class.
+
+recall
+Formula: \mathrm{Recall}=\frac{TP}{TP+FN}
+Definitions and relevance: Among programmes truly in a class, the fraction recovered by the model.
+
+specificity
+Formula: \mathrm{Specificity}=\frac{TN}{TN+FP}
+Definitions and relevance: The ability to avoid incorrectly assigning programmes to a given accreditation class.
+
+f1_score
+Formula: F_1=2\cdot\frac{\mathrm{Precision}\cdot\mathrm{Recall}}{\mathrm{Precision}+\mathrm{Recall}}
+Definitions and relevance: The harmonic mean of precision and recall, useful when classes are uneven.
+
+roc_auc
+Formula: \mathrm{AUC}=\int_0^1 TPR(FPR^{-1}(u))\,du
+Definitions and relevance: The area under the ROC curve, summarising class-separation ability across thresholds.
+
+cohens_kappa
+Formula: \kappa=\frac{p_o-p_e}{1-p_e}
+Definitions and relevance: p_o is observed agreement and p_e is chance agreement between predictions and true accreditation status.
+
+mcc
+Formula: \mathrm{MCC}=\frac{TP\cdot TN-FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}
+Definitions and relevance: A balanced binary association measure; macro/encoded multiclass MCC is reported by scikit-learn.
+
+shap
+Formula: f(x)=\phi_0+\sum_{i=1}^{M}\phi_i
+Definitions and relevance: phi_i is the contribution of feature i to the model output for a programme, supporting explanation of accreditation-risk predictions.

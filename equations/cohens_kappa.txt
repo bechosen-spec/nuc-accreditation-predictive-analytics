@@ -1,0 +1,3 @@
+cohens_kappa
+Formula: \kappa=\frac{p_o-p_e}{1-p_e}
+Definitions and relevance: p_o is observed agreement and p_e is chance agreement between predictions and true accreditation status.

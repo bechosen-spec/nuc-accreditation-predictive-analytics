@@ -1,0 +1,9 @@
+characteristic,value
+Observations,22150
+Columns in raw dataset,62
+Model input features before encoding,51
+Target variable,actual_accreditation_status
+Accreditation classes,"DENIED, FULL, INTERIM"
+Duplicate records,0
+Missing values,0
+Dataset source,Local CSV accompanying the original NUC accreditation notebook

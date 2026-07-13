@@ -1,0 +1,3 @@
+roc_auc
+Formula: \mathrm{AUC}=\int_0^1 TPR(FPR^{-1}(u))\,du
+Definitions and relevance: The area under the ROC curve, summarising class-separation ability across thresholds.

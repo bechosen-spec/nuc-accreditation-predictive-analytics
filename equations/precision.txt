@@ -1,0 +1,3 @@
+precision
+Formula: \mathrm{Precision}=\frac{TP}{TP+FP}
+Definitions and relevance: Among programmes predicted as a class, the fraction truly in that class.

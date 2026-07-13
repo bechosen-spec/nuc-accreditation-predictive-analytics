@@ -1,0 +1,3 @@
+f1_score
+Formula: F_1=2\cdot\frac{\mathrm{Precision}\cdot\mathrm{Recall}}{\mathrm{Precision}+\mathrm{Recall}}
+Definitions and relevance: The harmonic mean of precision and recall, useful when classes are uneven.

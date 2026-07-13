@@ -1,0 +1,103 @@
+\subsection*{Standardisation}
+\[
+z_i = \frac{x_i-\mu}{\sigma}
+\]
+x_i is an input feature value, mu is the training-set mean and sigma is the training-set standard deviation. In this study it standardises numeric questionnaire predictors for Logistic Regression.
+
+
+\subsection*{Logistic Regression}
+\[
+P(y=k\mid x)=\frac{\exp(\beta_k^\top x)}{\sum_{j=1}^{K}\exp(\beta_j^\top x)}
+\]
+K is the number of accreditation classes, x is the programme feature vector, and beta_k are class-specific coefficients.
+
+
+\subsection*{Decision Tree Gini}
+\[
+G(t)=1-\sum_{k=1}^{K}p_{k,t}^{2}
+\]
+p_{k,t} is the proportion of class k at node t. Splits prefer lower impurity, separating programmes into more homogeneous accreditation-risk groups.
+
+
+\subsection*{Random Forest Voting}
+\[
+\hat{y}=\operatorname{mode}\{h_b(x)\}_{b=1}^{B}
+\]
+B is the number of trees and h_b(x) is the class predicted by tree b for a programme.
+
+
+\subsection*{Gradient Boosting}
+\[
+F_m(x)=F_{m-1}(x)+\nu\gamma_m h_m(x)
+\]
+F_m is the boosted additive model at stage m, nu is the learning rate, and h_m is the weak learner fitted to residual/error information.
+
+
+\subsection*{Soft Voting}
+\[
+\hat{y}=\arg\max_k \frac{1}{M}\sum_{m=1}^{M}P_m(y=k\mid x)
+\]
+M is the number of member models and P_m is each model's class probability for an accreditation outcome.
+
+
+\subsection*{Accuracy}
+\[
+\mathrm{Accuracy}=\frac{TP+TN}{TP+TN+FP+FN}
+\]
+The fraction of accreditation decisions correctly classified.
+
+
+\subsection*{Precision}
+\[
+\mathrm{Precision}=\frac{TP}{TP+FP}
+\]
+Among programmes predicted as a class, the fraction truly in that class.
+
+
+\subsection*{Recall}
+\[
+\mathrm{Recall}=\frac{TP}{TP+FN}
+\]
+Among programmes truly in a class, the fraction recovered by the model.
+
+
+\subsection*{Specificity}
+\[
+\mathrm{Specificity}=\frac{TN}{TN+FP}
+\]
+The ability to avoid incorrectly assigning programmes to a given accreditation class.
+
+
+\subsection*{F1 Score}
+\[
+F_1=2\cdot\frac{\mathrm{Precision}\cdot\mathrm{Recall}}{\mathrm{Precision}+\mathrm{Recall}}
+\]
+The harmonic mean of precision and recall, useful when classes are uneven.
+
+
+\subsection*{Roc Auc}
+\[
+\mathrm{AUC}=\int_0^1 TPR(FPR^{-1}(u))\,du
+\]
+The area under the ROC curve, summarising class-separation ability across thresholds.
+
+
+\subsection*{Cohens Kappa}
+\[
+\kappa=\frac{p_o-p_e}{1-p_e}
+\]
+p_o is observed agreement and p_e is chance agreement between predictions and true accreditation status.
+
+
+\subsection*{Mcc}
+\[
+\mathrm{MCC}=\frac{TP\cdot TN-FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}
+\]
+A balanced binary association measure; macro/encoded multiclass MCC is reported by scikit-learn.
+
+
+\subsection*{Shap}
+\[
+f(x)=\phi_0+\sum_{i=1}^{M}\phi_i
+\]
+phi_i is the contribution of feature i to the model output for a programme, supporting explanation of accreditation-risk predictions.

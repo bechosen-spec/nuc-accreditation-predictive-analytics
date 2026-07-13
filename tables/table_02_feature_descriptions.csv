@@ -1,0 +1,63 @@
+feature,role,dtype,missing,unique_values,example_values
+programme_id,excluded identifier,object,0,22150,P00001; P00002; P00003; P00004; P00005
+institution_name,excluded identifier,object,0,40,Ahmadu Bello University; Kogi State University; Federal University of Technology Akure; University of Jos; University of Maiduguri
+programme_name,excluded identifier,object,0,30,Mechatronics Engineering; Banking and Finance; Biomedical Engineering; Agricultural Engineering; Guidance and Counselling
+discipline,model input,object,0,5,Engineering; Management; Education; Science; Computing
+year_of_accreditation,model input,int64,0,25,2013; 2010; 2009; 2006; 2015
+curriculum_aligned_with_BMAS,model input,float64,0,3,0.5; 1.0; 0.0
+innovative_courses_present,model input,float64,0,3,0.0; 0.5; 1.0
+curriculum_coverage_complete,model input,float64,0,3,1.0; 0.5; 0.0
+admission_requirements_compliant,model input,float64,0,3,1.0; 0.5; 0.0
+academic_regulations_defined,model input,float64,0,3,1.0; 0.5; 0.0
+tests_and_examinations_standardized,model input,float64,0,3,1.0; 0.5; 0.0
+evaluation_methods_clear,model input,float64,0,3,1.0; 0.5; 0.0
+degree_projects_adequate,model input,float64,0,3,0.5; 1.0; 0.0
+practical_work_adequate,model input,float64,0,3,0.5; 0.0; 1.0
+student_course_evaluation_present,model input,float64,0,3,0.0; 1.0; 0.5
+skills_acquisition_programme,model input,float64,0,3,0.5; 1.0; 0.0
+external_examiner_system,model input,float64,0,3,1.0; 0.5; 0.0
+internal_quality_assurance,model input,float64,0,3,1.0; 0.5; 0.0
+staff_student_ratio_compliant,model input,float64,0,3,1.0; 0.0; 0.5
+proportion_core_staff_sufficient,model input,float64,0,3,0.0; 1.0; 0.5
+staff_rank_mix_balanced,model input,float64,0,3,1.0; 0.0; 0.5
+academic_staff_qualification_high,model input,float64,0,3,1.0; 0.0; 0.5
+staff_competence_verified,model input,float64,0,3,0.5; 1.0; 0.0
+administrative_support_available,model input,float64,0,3,1.0; 0.5; 0.0
+non_teaching_staff_adequate,model input,float64,0,3,0.0; 1.0; 0.5
+academic_staff_development_programme,model input,float64,0,3,0.0; 1.0; 0.5
+non_academic_staff_development_programme,model input,float64,0,3,1.0; 0.5; 0.0
+laboratory_space_adequate,model input,float64,0,3,0.5; 0.0; 1.0
+laboratory_equipment_adequate,model input,float64,0,3,0.5; 1.0; 0.0
+classroom_space_adequate,model input,float64,0,3,0.5; 0.0; 1.0
+classroom_equipment_adequate,model input,float64,0,3,1.0; 0.5; 0.0
+office_accommodation_adequate,model input,float64,0,3,0.0; 0.5; 1.0
+safety_environment_present,model input,float64,0,3,1.0; 0.0; 0.5
+library_holdings_adequate,model input,float64,0,3,0.5; 1.0; 0.0
+library_material_current,model input,float64,0,3,1.0; 0.5; 0.0
+e_library_subscription_available,model input,float64,0,3,1.0; 0.0; 0.5
+e_library_access_good,model input,float64,0,3,0.5; 1.0; 0.0
+programme_funding_adequate,model input,float64,0,3,1.0; 0.0; 0.5
+budget_release_regular,model input,float64,0,3,0.5; 0.0; 1.0
+equipment_maintenance_budget_available,model input,float64,0,3,1.0; 0.5; 0.0
+research_collaboration_active,model input,float64,0,3,0.5; 1.0; 0.0
+research_output_present,model input,float64,0,3,1.0; 0.5; 0.0
+employer_rating_positive,model input,float64,0,3,1.0; 0.5; 0.0
+tracer_study_available,model input,float64,0,3,0.0; 1.0; 0.5
+curriculum_deficiency,model input,int64,0,2,1; 0
+staff_ratio_issue,model input,int64,0,2,1; 0
+staff_development_issue,model input,int64,0,2,0; 1
+lab_equipment_missing,model input,int64,0,2,0; 1
+lab_space_inadequate,model input,int64,0,2,1; 0
+library_currency_issue,model input,int64,0,2,1; 0
+funding_inadequate,model input,int64,0,2,0; 1
+office_space_issue,model input,int64,0,2,0; 1
+safety_equipment_issue,model input,int64,0,2,0; 1
+internet_access_issue,model input,int64,0,2,1; 0
+academic_score,excluded leakage-risk score,float64,0,27,69.23076923076923; 88.46153846153845; 73.07692307692307; 96.15384615384616; 65.38461538461539
+staffing_score,excluded leakage-risk score,float64,0,19,61.11111111111112; 94.44444444444444; 77.77777777777779; 55.55555555555556; 100.0
+physical_facilities_score,excluded leakage-risk score,float64,0,13,58.333333333333336; 50.0; 66.66666666666666; 83.33333333333334; 75.0
+library_score,excluded leakage-risk score,float64,0,9,75.0; 100.0; 37.5; 62.5; 50.0
+funding_score,excluded leakage-risk score,float64,0,7,83.33333333333334; 50.0; 66.66666666666666; 100.0; 33.33333333333333
+research_score,excluded leakage-risk score,float64,0,9,62.5; 100.0; 75.0; 50.0; 87.5
+self_study_score,excluded leakage-risk score,float64,0,12277,66.13034188034189; 83.31623931623932; 63.65918803418804; 73.01068376068375; 87.16559829059831
+actual_accreditation_status,target,object,0,3,INTERIM; FULL; DENIED
